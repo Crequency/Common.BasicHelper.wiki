@@ -1,10 +1,11 @@
 # What is LBPT ?
 
 LBPT is a new format to serialize/deserialize your data like json and xml.
+Its full name is `Line Based Property Table`.
 
 # Why is LBPT ?
 
-LBPT is simple and easy reading based on line.
+LBPT is simple and easy reading because of it's based on line by line.
 
 # Structure
 
