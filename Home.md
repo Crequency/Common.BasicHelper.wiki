@@ -1,3 +1,5 @@
+# Welcome
+
 Welcome to the `Common.BasicHelper` wiki!
 
 # Contribution
